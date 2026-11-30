@@ -396,6 +396,16 @@
       },
       "versions": [
         {
+          "version": "2.29.9",
+          "buildVersion": "197",
+          "date": "2026-11-30",
+          "localizedDescription": "## Changes in this release\n# release: 2.29.9\n\n## 🎉Highlights\n\n- 优化首页、站点选择和种子列表布局，统一多个页面的主题样式。\n\n## ✨新增功能\n\n- 设置中新增网络超时选项，可分别调整连接、发送和接收的等待时间。\n\n## 🐛修复问题\n\n- 批量刷新站点状态时，单个站点完成检查后立即保存结果，中途退出也能保留已完成的结果。\n\n## 🔧性能优化\n\n- 支持图片磁盘缓存，重启应用后仍可复用有效缓存，减少重复下载。\n\n\n## Secure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `197`\n- Source commit: `f9f7e783e3ce5a606293cdec48ad7d980a4c9c3b`\n\n## 📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n## 💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n## 🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute\n",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.9/pt_mate-2.29.9-unsigned.ipa",
+          "size": 14138482,
+          "minOSVersion": "15.0",
+          "sha256": "9ea4ac02fcc625abb55658e07513d862972d9bf14a8e5d669825140ecc16fcfb"
+        },
+        {
           "version": "2.29.8",
           "buildVersion": "196",
           "date": "2026-11-16",
@@ -434,16 +444,6 @@
           "size": 14072806,
           "minOSVersion": "15.0",
           "sha256": "b91d040c90e9437d8669b47262f5b3192ca5c5c27ba75e1db7b96df96551346c"
-        },
-        {
-          "version": "2.29.2",
-          "buildVersion": "190",
-          "date": "2026-09-30",
-          "localizedDescription": "## 升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\n## Changes in this release\n# release: 2.29.2\n\n## ✨新增功能\n- 新增“自动添加站点标签”开关，开启后为下载任务自动附加“站点/站点名称”标签，方便分类管理。\n\n## 🐛修复问题\n- 支持 Android 旧版安全数据迁移，通过备份恢复已有的 Cookie、API Key 和密码。\n- 修复首页切换站点或筛选条件后，旧请求覆盖当前结果的问题。\n- 修复 qBittorrent 分类菜单在小屏幕上显示不全的问题，支持滚动选择分类。\n\n## 📋其它\n- 将“尝鲜（接收 Beta 版本更新）”开关移至“关于”页面的应用更新区域。\n\n祝大家国庆快乐 🎆🎇\n\n\n## Secure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `190`\n- Source commit: `210497bdece02c72fa3887031abdf57da81f206c`\n\n## 📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n## 💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n## 🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute\n",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.2/pt_mate-2.29.2-unsigned.ipa",
-          "size": 14068353,
-          "minOSVersion": "15.0",
-          "sha256": "36d265fca96603bbd5fbfd31d8fc016b404eea0cabb57e39cba7ce24d66566dd"
         }
       ]
     }
