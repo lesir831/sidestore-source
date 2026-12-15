@@ -396,6 +396,16 @@
       },
       "versions": [
         {
+          "version": "2.29.10",
+          "buildVersion": "198",
+          "date": "2026-12-14",
+          "localizedDescription": "## Changes in this release\n- 适配新版猪猪（PigGo Lab API），支持无关键词浏览及分类标签显示；旧版 Cookie 用户需重新配置 API Token。\n- 修复首页搜索栏不显示已提交的关键词。\n- 更新 Flutter / Android 构建工具链，修复 Android 发布检查的兼容问题。\n- 修正 SideStore 源和 README 截图资源。\n\n\n## Secure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `198`\n- Source commit: `8c363a5c2a45b704dca57b18fc90193993980b31`\n\n## 📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n## 💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n## 🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute\n",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.10/pt_mate-2.29.10-unsigned.ipa",
+          "size": 14505075,
+          "minOSVersion": "15.0",
+          "sha256": "c8e3eb6a444b19e8b12075ee24ef63c0f407615f93e2356923af9a38f3147f32"
+        },
+        {
           "version": "2.29.9",
           "buildVersion": "197",
           "date": "2026-11-30",
@@ -434,16 +444,6 @@
           "size": 14070391,
           "minOSVersion": "15.0",
           "sha256": "7507198577b2e5811488fd071b7419c32bf4e9f7262bb327ba2749163feeb937"
-        },
-        {
-          "version": "2.29.3",
-          "buildVersion": "191",
-          "date": "2026-10-05",
-          "localizedDescription": "## 升级前必读：请先导出备份\n\n本版本升级了 Android 安全存储，旧版安全存储可能无法直接兼容。请在升级安装前使用应用内导出功能备份数据；备份文件是包含 Cookie、API Key 和密码等凭据的明文 JSON，请妥善保管，并在恢复成功后立即删除。\n\n## Changes in this release\n# release: 2.29.3\n\n## ✨新增功能\n- 聚合搜索整合到首页，可在搜索面板切换当前站点或聚合搜索，搜索结果直接显示在首页。\n\n## 🐛修复问题\n- 支持在 iOS 种子详情页侧滑返回。\n- 修复标签展示设置未同步控制种子列表项标签的问题。\n\n\n## Secure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `191`\n- Source commit: `68651029bd3b7d449b9d01f023f76d84f4768449`\n\n## 📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n## 💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n## 🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute\n",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.3/pt_mate-2.29.3-unsigned.ipa",
-          "size": 14072806,
-          "minOSVersion": "15.0",
-          "sha256": "b91d040c90e9437d8669b47262f5b3192ca5c5c27ba75e1db7b96df96551346c"
         }
       ]
     }
