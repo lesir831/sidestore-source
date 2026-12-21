@@ -32,6 +32,16 @@
       },
       "versions": [
         {
+          "version": "1.13.5",
+          "buildVersion": "11305",
+          "date": "2026-12-21",
+          "localizedDescription": "# Simple Live v1.13.5 更新速览\n\n更新日期：2026-12-21（初版 2026-12-20，补充修复 2026-12-21）\n\n本版主题：关注与观看记录批量管理、多标签、多维排序、多标签同步合并，以及关注报告分享站；同时包含此前的快手/虎牙登录与播放修复。\n\n## 2026-12-21 补充修复\n\n- 修复非全屏/窗口化时各类底部弹窗只显示标题、列表空白的问题（聊天用户菜单、弹幕设置、直播设置、清晰度、线路、定时关闭、账号弹窗、标签管理等），全端生效。\n- 移动端抖音登录改为桌面浏览器指纹并自动弹出登录弹窗，Android/iOS 可直接扫码登录。\n- 移除播放页和播放设置里的实时字幕入口与字幕悬浮层；当前本地语音识别模型效果和泛化能力不足，底层能力暂留，后续再恢复入口。\n- 远程房间同步分片导入改为串行处理，避免并发分片导致数据交错。\n\n## 快手在线人数修复\n\n- 修复快手直播间在线人数有时显示 0 的问题：详情页返回的是分区聚合值而非房间在线人数，现改为只读房间级字段，解析失败显示占位「-」而不是 0。\n- 播放中轮询不会被偶发的 0 误降，连续两次取 0 才下降，并按 30 秒限频回查分区接口兜底。\n- 识别快手直播间风控页，不再误判为下播。\n- 快手 Cookie 获取与设备注册限频，减少无谓请求；清晰度列表与搜索翻页兜底增强。\n\n## 虎牙账号登录与会员清晰度解锁\n\n- 账号管理新增虎牙账号：登录后解锁会员清晰度挡位（HDR/原画最高挡），不登录正常观看。\n- 手机端支持 App 内网页登录自动保存 Cookie，也支持手动粘贴、文件导入、查看、导出与清除。\n- 配置 Cookie 后 HDR 挡位不再隐藏，HDR/蓝光/原画优先 H.265，普通挡位保持 H.264。\n\n## 快手扫码登录\n\n- 快手账号支持扫码登录：快手 APP 扫码确认后自动换取直播 Cookie，二维码约 1 分钟未扫码自动刷新。\n- 已扫码、已确认、过期、失败状态均有提示；TV 端同样支持（设置 → 快手账号 → 扫码登录）。\n\n## 账号同步通道补齐\n\n- 局域网同步与远程同步新增「发送虎牙账号」，手机登录后一键推送到 TV 等设备。\n- 配置包格式升级到 v5：五家账号 Cookie 统一走 accounts 字段，虎牙支持有效期；旧配置包导入自动兜底恢复。\n- WebDAV、配置备份、局域网 HTTP、SignalR 远程同步四条通道全部对齐虎牙账号。\n\n## 关注、记录与标签\n\n- 观看记录支持全选、反选、批量删除，并可按时间、主播名和平台排序；修复选中圆圈不即时刷新的问题。\n- 关注列表支持跨页全选、反选、批量删除、批量特别关注和批量标签编辑，批量弹窗内可直接新建标签。\n- 一个主播可属于多个标签；标签选择支持搜索、全选结果、反选、清空和半选状态。\n- 关注列表支持关注时间、名称、平台、直播状态、最近观看等排序，排序偏好本地保存并随完整配置备份迁移。\n- 配置包、WebDAV、局域网和远程房间同步支持多标签关系；非覆盖模式自动合并，覆盖模式整体替换。\n\n## 关注报告分享站\n\n- 独立网页：[https://show.june6699.top](https://show.june6699.top)。\n- 上传关注导出数据后可生成平台分布、标签云、关注趋势和可筛选的主播列表，不保存登录 Cookie。\n\n## 桌面与 iOS 包\n\n- Linux 提供 x86_64 的 deb 和免安装 zip；macOS 提供 universal dmg/zip；iOS 提供未签名 ipa。\n- macOS 最低系统为 11.0，iOS 最低系统为 14.0；iOS 包需自行签名，macOS 未公证时需手动允许打开。\n\n## 当前说明\n\n- 非覆盖同步按并集合并，不传播单端标签移除；需要同步删除结果时使用覆盖恢复。\n- 虎牙贡献榜网页端无数据源，本版不提供；快手弹幕仍只解析评论。\n- 扫码接口若被快手调整，请改用手动粘贴 Cookie 并反馈。",
+          "downloadURL": "https://github.com/lesir831/sidestore-source/releases/download/simple-live-v1.13.5/ios_no_sign.ipa",
+          "size": 35420485,
+          "minOSVersion": "14.0",
+          "sha256": "4a1382ce84a0104af80403d048633f07dfe38ad3c0893271efa9b30c2680d360"
+        },
+        {
           "version": "1.13.4",
           "buildVersion": "11304",
           "date": "2026-11-29",
@@ -70,16 +80,6 @@
           "size": 35004780,
           "minOSVersion": "13.0",
           "sha256": "68db3607f47532844c377d3ead950a5cce67f32835320e3977ee97b4829fec03"
-        },
-        {
-          "version": "1.12.8",
-          "buildVersion": "11208",
-          "date": "2026-08-19",
-          "localizedDescription": "## 重点更新\r\n\r\n这次想了想，还是直接作为最新版发布吧，但是是最新版的test版本，对于一些1.12.8-pre的问题进行了修复，并提供了全平台发布。\r\n\r\n- 修复 Android、iOS、Windows、macOS、Linux 全屏播放锁定控制后无法重新解锁的问题。锁定时轻触播放器会短暂显示解锁按钮，再次点击即可解除锁定。\r\n- 修复 Windows、macOS、Linux 进入直播间后标题不可见的问题；桌面播放器现在会在视频上方显示直播间标题。\r\n- Windows“其他设置”新增 GPU 偏好：自动、省电/核显、高性能/NVIDIA 独显。修改后完全重启应用生效；这是系统偏好，不保证按适配器名称强制绑定。\r\n- 关注页直播封面改用 640x360 预览解码、独立缓存和销毁淘汰策略，降低大量关注或频繁刷新时的内存增长，相关反馈见 [issue #107](https://github.com/June6699/dart_simple_live/issues/107)。\r\n- 播放器新增直播流停滞 watchdog：播放位置连续无进度约 15 秒（持续 buffering 使用更长宽限）时进入有限次数的自动刷新和换线恢复，避免主播网络抖动时画面长时间卡住。\r\n- 移动端特别关注开播提醒提前请求通知权限并建立状态基线；应用进程仍存活时后台刷新可正常发出本地通知。应用被系统或用户强制结束后的推送仍需要服务端接入 FCM/APNs。\r\n- iOS 当前仍不支持系统画中画（PiP）；现有 `media_kit`/`floating` 播放链路没有可安全复用的原生 AVPlayer PiP 输出。\r\n- 修复新版 Flutter/Xcode 下的 macOS、iOS 发布构建兼容问题：固定 Apple 平台相关依赖版本，并将 macOS 应用入口迁移到当前 Swift 写法。\r\n- 修复快手直播状态误判：有效直播流 ID 不再因临时缺少播放地址被认定为下播；刷新时需要连续三次确认离线且没有有效播放证据才结束直播状态。\r\n- 修复 Windows、macOS、Linux 桌面端音量滑条点击后立即消失、鼠标移入后无法拖动和反复闪烁的问题。浮层遮罩及底层播放器鼠标离开事件不再关闭滑条，指针在滑条内时保持可交互，离开后保留 600ms 回移宽限。\r\n- 新增桌面端直播间音量快捷键：默认上方向键增加音量、下方向键减少音量，每次调整 5%，范围限制为 0% 至 100%，并持久化到播放器音量设置。\r\n- 将同步服务选择和连接方式设置移到“数据同步”页面；同步服务可在自建服务器、Cloudflare Worker 和自定义地址之间选择。\r\n- 同步连接方式改为本地代理端口输入：留空表示直连，只填写端口号（例如 `51888`）表示使用 `127.0.0.1:51888`，并兼容迁移旧的地址格式。\r\n- 桌面快捷键设置现在仅在 Windows、macOS、Linux 显示；重复分配按键时会保留原绑定并提示冲突。\r\n- 修复 Windows 窗口贴到屏幕边缘后重新启动出现约 8 像素间隙的问题，相关反馈见 [issue #99](https://github.com/June6699/dart_simple_live/issues/99)。\r\n- 修复部分 Android 设备播放一段时间后画面冻结但声音仍正常的问题；播放器会在检测到异常 Surface 时进行有限次数的恢复，相关反馈见 [issue #97](https://github.com/June6699/dart_simple_live/issues/97)。\r\n- 修复 Android 后台或系统窗口切换期间定时关闭可能错过截止时间的问题；到点后会按绝对截止时间执行退出，相关反馈见 [issue #97](https://github.com/June6699/dart_simple_live/issues/97)。\r\n- 修复 Android 手机在系统小窗、自由窗和分屏中退出横向播放全屏后仍保持横屏的问题：退出时先终止全屏状态，再明确恢复竖屏，避免厂商窗口回调重新请求横屏。平板及其他大屏设备保持系统自动方向，避免强制横竖屏或出现不必要的留黑。\r\n- 优化 Android 系统小窗、自由窗和分屏中横向直播的全屏切换：兼容不同厂商的窗口状态；从系统小窗展开回常规窗口后，会重新请求横屏并恢复沉浸式全屏。系统小窗的展开尺寸仍由系统控制。\r\n- iOS 新增默认开启的“原画省电优化”：保持原画码流、硬件解码和 ProMotion 高刷新率，只将输出纹理限制在当前屏幕物理像素范围内，减少 4K 原画缩放显示时的 GPU 与内存带宽开销；遇到兼容问题可在“直播间设置”中关闭。\r\n- 优化弹幕空闲与隐藏状态的帧调度：无弹幕、关闭弹幕或清空弹幕后不再持续驱动动画，减少直播播放期间的额外 CPU/GPU 工作。\r\n- 播放信息新增实际硬件解码器、视频编码、FPS、码率、源分辨率和输出纹理分辨率，方便确认 iOS 是否实际使用 VideoToolbox；同时修正 VideoTrack 详情复制错误。\r\n- 修复斗鱼弹幕连接：统一尝试 `danmuproxy.douyu.com` 的 8501-8506 端口，连接失败时自动切换备用端点，断线重连不再被提前取消。\r\n- 优化抖音弹幕连接：先协商动态 IM 上下文和游标，再连接推送服务器；动态接口受限时保留兼容地址，并增加可识别的风控、空响应和握手失败日志。\r\n- TV 端分离“定时刷新关注状态”和“进入关注页时刷新”两个开关；Android TV 与 TV-Windows 均新增快手账号管理，可保存、查看、复制和清除 Cookie，并支持局域网/WebDAV/配置备份同步。\r\n\r\n## 设备范围\r\n\r\n- Windows、macOS、Linux：包含音量滑条修复、音量快捷键和同步设置入口调整。\r\n- Android、iOS：包含全屏锁定后的触摸解锁修复和同步设置入口调整；iOS 额外包含原画纹理省电优化、硬件加速提示和播放诊断增强。\r\n- TV：不改动 TV 专用 UI；快手共享核心解析修复会同时改善 TV 关注状态刷新。\r\n\r\n## 下载文件\r\n\r\n- Windows：`SimpleLive-Windows-v1.12.8.zip`\r\n- Linux DEB：`simple_live_app-1.12.8+11208-linux.deb`\r\n- Linux ZIP：`simple_live_app-1.12.8+11208-linux.zip`\r\n- macOS DMG：`simple_live_app-1.12.8+11208-macos.dmg`\r\n- macOS ZIP：`simple_live_app-1.12.8+11208-macos.zip`\r\n- iOS 未签名安装包：`ios_no_sign.ipa`\r\n- Android arm64：`SimpleLive-v1.12.8-arm64-v8a-release.apk`\r\n- Android armeabi-v7a：`SimpleLive-v1.12.8-armeabi-v7a-release.apk`\r\n- Android x86_64：`SimpleLive-v1.12.8-x86_64-release.apk`",
-          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.12.8/ios_no_sign.ipa",
-          "size": 31256179,
-          "minOSVersion": "13.0",
-          "sha256": "d9e1df955ad9f3b3323dd41a0a2e41ee27b0ba33a5b87f6e5e5caaa1898e8d04"
         }
       ]
     },
@@ -396,6 +396,16 @@
       },
       "versions": [
         {
+          "version": "3.0.0",
+          "buildVersion": "199",
+          "date": "2026-12-21",
+          "localizedDescription": "## Changes in this release\n# release: 3.0.0\n\n# 🕊️ PT Mate 3.0.0 · 焕然一新\n\n从第一缕晨光到漫天星月，信鸽将陪伴你的每一次探索。\n\nPT Mate 3.0 带来了迄今为止最大规模的视觉升级。我们重新设计了整个应用，让界面更加轻盈、自然，也让每一次操作更加舒适。\n\n## 🎉 Highlights\n\n### 全新的信鸽设计语言\n\n以天空、云朵、阳光与信鸽为灵感，重新构建 PT Mate 的视觉体验。\n\n- 全新应用图标与品牌形象。\n- 更柔和的色彩、细腻的光影与圆润的视觉风格。\n- 重新设计的信息层级与排版，让资源浏览更加清晰。\n- 从按钮、输入框到弹窗与消息提示，统一每一处细节。\n\n### 三种天空，三种心情\n\n- 🌤️ **晴空** — 温暖明亮的金色阳光，带来舒适而富有活力的浏览体验。\n- ☁️ **蓝天** — 通透清爽的蔚蓝天空，让界面更加轻盈纯净。\n- 🌙 **月夜** — 静谧深邃的星空，陪伴每一次深夜探索。\n\n支持跟随系统深色模式自动切换，白天保留你喜欢的主题，夜晚自动进入月夜。\n\n### 为大小屏幕重新设计\n\n从掌中的手机到桌面显示器，每一种屏幕都有适合自己的布局。\n\n- 移动端拥有更加自然的操作与浏览体验。\n- 桌面端充分利用宽屏空间，展示更多信息。\n- 全新首页、资源详情、站点管理、下载管理、设置与关于页面。\n\n## ✨ 新增功能\n\n- **全新站点切换**，支持搜索、网格与列表视图，站点状态一目了然。\n- **全新搜索与筛选面板**，点击搜索框自动聚焦并唤起键盘，点击分类则直接进入筛选。\n- **全新下载弹框**，支持分类路径预览、标签搜索与更便捷的保存路径选择。\n- **全新站点管理**，上传量、下载量、魔力值、分享率及最后访问时间清晰呈现。\n- **全新消息提示**，通过统一的色彩与图标区分成功、警告、错误和普通消息。\n- **全新关于页面**，沉浸式天空插画，搭配更加简洁的版本与项目信息。\n\n## 🐛 修复问题\n\n- 修复下载管理页面刷新按钮挤压下载器信息的问题。\n- 改善部分小屏设备上的布局拥挤与信息展示问题。\n- 统一不同页面的输入框、下拉菜单及选中状态样式。\n\n## 🔧 性能优化\n\n- 移除体积较大的自定义启动页资源，减轻安装包负担。\n- 优化插画资源，在保留视觉细节的同时减少空间占用。\n\n---\n\n**全新的天空，熟悉的陪伴。**\n\n感谢每一位使用、反馈和支持 PT Mate 的朋友。愿这只小小的信鸽，继续为你带来发现的快乐。🕊️\n\n\n## Secure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `199`\n- Source commit: `83e51e1540bcfeca9aa63a64226a81f22672891d`\n\n## 📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n## 💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n## 🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute\n",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v3.0.0/pt_mate-3.0.0-unsigned.ipa",
+          "size": 15700294,
+          "minOSVersion": "15.0",
+          "sha256": "b87abc42097a08b2a769425ab64c6aec605d1ef410eb45ffe2508b3f88515406"
+        },
+        {
           "version": "2.29.10",
           "buildVersion": "198",
           "date": "2026-12-14",
@@ -434,16 +444,6 @@
           "size": 14084035,
           "minOSVersion": "15.0",
           "sha256": "f2de0f82e9d4ca0d01f15b2acbd7a2598ef9a7f6e2d44d535715a0072b23f991"
-        },
-        {
-          "version": "2.29.4",
-          "buildVersion": "192",
-          "date": "2026-10-18",
-          "localizedDescription": "## Changes in this release\n# release: 2.29.4\n\n## ✨新增功能\n- 优化首页搜索弹框布局及分类、搜索策略选项样式，适配不同屏幕尺寸。\n\n## 🐛修复问题\n- 修复封面全屏预览双指缩放与滑动翻页的手势冲突。\n- 修复首页排序按钮未使用主题色的问题。\n\n\n## Secure-storage rollout\n\n- Phase: `phase1`\n- `ENABLE_SECURE_STORAGE_TRANSACTIONS`: `false`\n- Android versionCode: `192`\n- Source commit: `1da123e52e25ad5a6fe4f703d485128b21cc0d81`\n\n## 📱 Android APK Downloads\n\n- **ARM64 APK** (arm64-v8a): For modern 64-bit devices\n\n## 💻 Desktop Downloads\n\n- **Windows x64**: Windows installer for 64-bit systems\n- **Linux x64**: Linux AppImage for 64-bit systems (portable, no installation required)\n- **macOS x64**: macOS DMG image for 64-bit systems\n- **macOS x64 (app)**: Zipped .app file for manual installation or use on systems where DMG is not preferred\n\n## 🍎 iOS Downloads\n\n- **Unsigned IPA**: For sideloading with tools like AltStore, Sideloadly, etc.\n- **Xcode Archive**: For developers to re-sign and distribute\n",
-          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v2.29.4/pt_mate-2.29.4-unsigned.ipa",
-          "size": 14070391,
-          "minOSVersion": "15.0",
-          "sha256": "7507198577b2e5811488fd071b7419c32bf4e9f7262bb327ba2749163feeb937"
         }
       ]
     }
