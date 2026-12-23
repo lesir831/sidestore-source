@@ -8,6 +8,7 @@
 - PiliPlusX Legacy（保留旧 Bundle ID 的兼容版本）
 - [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus)
 - [PT Mate](https://github.com/JustLookAtNow/pt_mate)
+- PT Mate Legacy（保留旧 Bundle ID 的兼容版本）
 
 ## Source URL
 

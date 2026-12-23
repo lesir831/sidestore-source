@@ -12,7 +12,7 @@
       "com.example.kazumi",
       "com.example.piliplusx",
       "com.example.piliplus",
-      "com.example.flutterApplicationMTeam"
+      "com.github.justlookatnow.ptmate"
     ],
     "apps": [],
     "news": []
@@ -152,15 +152,37 @@
     {
       "github": {
         "repository": "JustLookAtNow/pt_mate",
-        "assetPattern": "^pt_mate-.*-unsigned\\.ipa$"
+        "assetPattern": "^pt_mate-.*-unsigned\\.ipa$",
+        "publishedOnOrAfter": "2026-12-22"
       },
       "metadata": {
         "name": "PT Mate",
-        "bundleIdentifier": "com.example.flutterApplicationMTeam",
+        "bundleIdentifier": "com.github.justlookatnow.ptmate",
         "developerName": "JustLookAtNow",
         "subtitle": "PT 私有种子站点伴侣",
-        "localizedDescription": "PT Mate 是使用 Flutter 和 Material Design 3 开发的私有种子站点客户端，支持多种 PT 站点的种子浏览、搜索、收藏和下载管理。\n\n主要功能包括多站聚合搜索、qBittorrent / Transmission 下载器集成、本地中转下载、WebDAV 备份恢复及 Cookie Cloud 同步。使用 Cookie Cloud 时请只连接可信的私有服务，并留意 PT 站点的多 IP 与异地登录风控。",
-        "iconURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/v2.28.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+        "localizedDescription": "PT Mate 是使用 Flutter 和 Material Design 3 开发的私有种子站点客户端，支持多种 PT 站点的种子浏览、搜索、收藏和下载管理。\n\n主要功能包括多站聚合搜索、qBittorrent / Transmission 下载器集成、本地中转下载、WebDAV 备份恢复及 Cookie Cloud 同步。使用 Cookie Cloud 时请只连接可信的私有服务，并留意 PT 站点的多 IP 与异地登录风控。\n\n上游从 v3.0.1 起将 iOS Release Bundle ID 更改为 com.github.justlookatnow.ptmate。本条目跟进新 ID 的当前版本；它可与旧版共存，但无法覆盖安装或原地升级旧版，请先在旧版中通过配置备份或 WebDAV 导出数据，再导入当前版本。",
+        "iconURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/v3.0.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+        "tintColor": "1D4ED8",
+        "category": "utilities",
+        "appPermissions": {
+          "entitlements": [],
+          "privacy": {}
+        }
+      }
+    },
+    {
+      "github": {
+        "repository": "JustLookAtNow/pt_mate",
+        "assetPattern": "^pt_mate-.*-unsigned\\.ipa$",
+        "releaseTagPattern": "^(?:v3\\.0\\.0|v[0-2]\\..*)$"
+      },
+      "metadata": {
+        "name": "PT Mate Legacy",
+        "bundleIdentifier": "com.example.flutterApplicationMTeam",
+        "developerName": "JustLookAtNow",
+        "subtitle": "旧 Bundle ID 的兼容版本",
+        "localizedDescription": "此条目保留 PT Mate v3.0.0 及更早版本使用的旧 Bundle ID（com.example.flutterApplicationMTeam），供已安装用户重装或回退。\n\n上游从 v3.0.1 起已经迁移到新的 Bundle ID（com.github.justlookatnow.ptmate），旧版无法原地升级到当前版，也不会再从本条目获得新版本。迁移前请在旧版中通过配置备份或 WebDAV 导出数据，然后安装 PT Mate 当前版并恢复。",
+        "iconURL": "https://raw.githubusercontent.com/JustLookAtNow/pt_mate/v3.0.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
         "tintColor": "1D4ED8",
         "category": "utilities",
         "appPermissions": {
