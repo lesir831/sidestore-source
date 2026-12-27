@@ -10,6 +10,7 @@
 - [PT Mate](https://github.com/JustLookAtNow/pt_mate)
 - PT Mate Legacy（保留旧 Bundle ID 的兼容版本）
 - [FluxDown](https://github.com/zerx-lab/FluxDown)（含预发布版，按发布顺序保留最近 5 个有 iOS 侧载包的版本）
+- [轻哩 LiLite](https://github.com/liuliuya2333/LiLite)（iOS 正式版）
 
 ## Source URL
 
