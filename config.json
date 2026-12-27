@@ -12,7 +12,8 @@
       "com.example.kazumi",
       "com.example.piliplusx",
       "com.example.piliplus",
-      "com.github.justlookatnow.ptmate"
+      "com.github.justlookatnow.ptmate",
+      "com.fluxdown.app"
     ],
     "apps": [],
     "news": []
@@ -188,6 +189,30 @@
         "appPermissions": {
           "entitlements": [],
           "privacy": {}
+        }
+      }
+    },
+    {
+      "github": {
+        "repository": "zerx-lab/FluxDown",
+        "assetPattern": "^FluxDown-.*-ios-sideload-unsigned\\.ipa$",
+        "includePrereleases": true,
+        "marketingVersionFromTag": true
+      },
+      "metadata": {
+        "name": "FluxDown",
+        "bundleIdentifier": "com.fluxdown.app",
+        "developerName": "zerx-lab",
+        "subtitle": "多协议下载管理器",
+        "localizedDescription": "FluxDown 支持 HTTP、FTP、BitTorrent 和 eD2K 等多种下载协议，也可连接 NAS 或服务器管理远程下载任务。\n\n本源收录官方 iOS 侧载版，包括正式版和预发布版。带有 rc 标记的版本为候选发布版。",
+        "iconURL": "https://raw.githubusercontent.com/zerx-lab/FluxDown/v0.6.15-rc.1/assets/logo/fluxdown_logo.png",
+        "tintColor": "3B82F6",
+        "category": "utilities",
+        "appPermissions": {
+          "privacy": {
+            "NSFaceIDUsageDescription": "Verify your identity to reveal the API access token.",
+            "NSLocalNetworkUsageDescription": "FluxDown connects to download hosts (NAS or servers) and paired devices on your local network."
+          }
         }
       }
     }
